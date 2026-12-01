@@ -4,13 +4,13 @@ Goal of the project: Build a credit risk model and provide a scorecard to use in
 
 Terms:
 
-PD: probability of default in logistic regression
+PD: probability of default in logistic regression.
 Probability of default means the likelihood that a borrower will default on debt (credit card, mortgage or non-mortgage loan) over a one-year period (Basel).
 
-EAD: exposure at default in beta regression model
+EAD: exposure at default in beta regression model.
 The amount to be exposure in the case of default. It is the amount that the borrower has to pay the bank at the time of default.
 
-LGD: Loss given default in beta regression model
+LGD: Loss given default in beta regression model.
 The percentage of exposure a lender loses when a borrower defaults, after accounting for recovery from collateral or restructuring. It is calculated as LGD = EAD * (1 - RR) where RR is recovery rate.
 
 After building PD model, use it to develop scorecards that simplify loan approval decisions, making them more practical for bank officers to use than the underlying statistical model.
