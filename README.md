@@ -69,6 +69,7 @@ CONTINOUS VARIABLES and DISCRETE VARIABLES
 I.3 CHECK MISSING VALUES N CLEAN
 
 II. PD MODEL. PREPRATION
+
 II.1. DEPENDENT VARIABLES. GOOD BAD DEFINITION. DEFAUL N NON-DEFAULT ACCOUNT
 
 Default definition: overdue > 90 days
@@ -93,6 +94,7 @@ Y_EAD: CCF (credit conversion factor)
 X123..: the same
 
 II.2. SPLIT DATA: TRAIN N TEST DATA
+
 II.3 CAL WOE N IV FOR INDEPENDENT VARIABLES
 WOE shows discriminatory power of category or of variable Xi. WOE is far from 0 is good
 IV tells predictive power of Xi. IV from 0.1-0.3: medium, >0.3: strong, >0.5: suspiciously high
